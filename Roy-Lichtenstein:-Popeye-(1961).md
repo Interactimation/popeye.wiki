@@ -1,3 +1,5 @@
+![lichtenstein popeye 1961](https://raw.githubusercontent.com/Interactimation/popeye/master/SMALLOPAQUEpopeye_popart_lichtenstein_squarePlex.png)
+
 Lichtenstein signs this painting with a copyright symbol (his first) -which visually echoes the lid of the can
 
 Popeye is an intellectual property, one this artist did not create -is this a playful flaunting of copyright? Or does it represent a sort of "prior claim" on Warhol?
