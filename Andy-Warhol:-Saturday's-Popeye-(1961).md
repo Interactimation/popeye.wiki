@@ -6,6 +6,9 @@ Warhol felt his territory invaded when Lichtenstein's Popeye dropped the same ye
 
 He stopped painting cartoon characters (and started advertising Campbell's)
 
+[### POP ART](https://github.com/Interactimation/popeye/wiki/Pop-Art/_edit)
+
+
 img  
 https://www.artimage.org.uk/6098/andy-warhol/saturday-s-popeye--1961  
 more  
