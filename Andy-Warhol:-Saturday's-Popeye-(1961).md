@@ -2,7 +2,8 @@
 
 Before the _Soup Cans_, before the _Brillo Boxes_ -before the silk screen, factory style took over - Warhol painted this Popeye-in-negative-space, staking a startling claim to comic strips as art
  
-Warhol gave up painting cartoon characters -and felt his territory invaded- when Lichtenstein's Popeye dropped the same year  
+Warhol felt his territory invaded when Lichtenstein's Popeye dropped the same year  
+
 He stopped painting cartoon characters (and started advertising Campbell's)
 
 img  
