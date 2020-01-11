@@ -4,8 +4,6 @@ Part of a whole series of works, including one piece which sold for $28 million,
 
 [**POP ART**](https://github.com/Interactimation/popeye/wiki/Pop-Art/_edit)
 
-[**POP ART**](https://github.com/Interactimation/popeye/wiki/Pop-Art/_edit)
-
 [**Warhol**](https://github.com/Interactimation/popeye/wiki/Andy-Warhol%3A-Saturday%27s-Popeye-%281961%29/_edit)  
 [**Lichtenstein**](https://github.com/Interactimation/popeye/wiki/Roy-Lichtenstein:-Popeye-(1961))  
 [**Koons**](https://github.com/Interactimation/popeye/wiki/Jeff-Koons:-Popeye-(Ca.-2011))
