@@ -2,6 +2,9 @@
 )
 Part of a whole series of works, including one piece which sold for $28 million, the various incarnations of Popeye by Jeff Koons are licensed copies of a licensed character -a fact not exactly advertised by the artist, who does not fabricate the sculptures
 
+[**POP ART**](https://github.com/Interactimation/popeye/wiki/Pop-Art/_edit)
+
+
 img  
 stainless  
 http://www.jeffkoons.com/artwork/popeye-stainless/popeye  
