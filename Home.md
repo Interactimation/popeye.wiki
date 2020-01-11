@@ -3,23 +3,4 @@
 
 ### A Table of Topics
 
-#### APPROPRIATION
-##### Pop Art
-##### Folk Art
-##### Sculpture
-##### Off Brand
-
-#### MEDIA
-##### Print
-##### Animation
-##### Radio
-##### Video Games
-
-##### Live Action Film
-
-
-
-
-#### Popeye on the Catwalk: Fashion
-#### Popeye: Copyright
-####  
+[**POP ART**](https://github.com/Interactimation/popeye/wiki/POP-ART)
