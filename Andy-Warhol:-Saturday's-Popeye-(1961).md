@@ -1,0 +1,9 @@
+Before the _Soup Cans_, before the _Brillo Boxes_ -before the silk screen, factory style took over - Warhol painted this Popeye-in-negative-space, staking a startling claim to comic strips as art
+ 
+Warhol gave up painting cartoon characters -and felt his territory invaded- when Lichtenstein's Popeye dropped the same year  
+He stopped painting cartoon characters (and started advertising Campbell's)
+
+img  
+https://www.artimage.org.uk/6098/andy-warhol/saturday-s-popeye--1961  
+more  
+https://www.theartstory.org/artist/warhol-andy/artworks/
