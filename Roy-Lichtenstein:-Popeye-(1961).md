@@ -4,7 +4,7 @@ Popeye is an intellectual property, one this artist did not create -is this a pl
 
 > ‘Don't pay any attention to what they write about you. Just measure it in inches.’ - Andy Warhol
 
-[### POP ART](https://github.com/Interactimation/popeye/wiki/Pop-Art/_edit)
+[**POP ART**](https://github.com/Interactimation/popeye/wiki/Pop-Art/_edit)
 
 
 img  
