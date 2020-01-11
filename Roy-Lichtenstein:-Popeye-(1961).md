@@ -9,6 +9,15 @@ Popeye is an intellectual property, one this artist did not create -is this a pl
 [**POP ART**](https://github.com/Interactimation/popeye/wiki/Pop-Art/_edit)
 
 
+[**POP ART**](https://github.com/Interactimation/popeye/wiki/Pop-Art/_edit)
+
+[**Warhol**](https://github.com/Interactimation/popeye/wiki/Andy-Warhol%3A-Saturday%27s-Popeye-%281961%29/_edit)  
+[**Lichtenstein**](https://github.com/Interactimation/popeye/wiki/Roy-Lichtenstein:-Popeye-(1961))  
+[**Koons**](https://github.com/Interactimation/popeye/wiki/Jeff-Koons:-Popeye-(Ca.-2011))
+
+[**HOME**](https://github.com/Interactimation/popeye/wiki)
+
+
 img  
 https://www.artimage.org.uk/4144/roy-lichtenstein/popeye--1961  
 more  
