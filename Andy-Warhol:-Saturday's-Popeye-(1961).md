@@ -1,3 +1,5 @@
+![warhol popeye 1961](https://raw.githubusercontent.com/Interactimation/popeye/master/SMALLOPAQUEpopeye_popart_warhol_squarePlex.png)
+
 Before the _Soup Cans_, before the _Brillo Boxes_ -before the silk screen, factory style took over - Warhol painted this Popeye-in-negative-space, staking a startling claim to comic strips as art
  
 Warhol gave up painting cartoon characters -and felt his territory invaded- when Lichtenstein's Popeye dropped the same year  
