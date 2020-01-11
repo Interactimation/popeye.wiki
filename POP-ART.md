@@ -1,4 +1,4 @@
-[**Andy Warhol: Saturday's Popeye (1961)**](https://github.com/Interactimation/popeye/wiki/Andy-Warhol%3A-Saturday%27s-Popeye-%281961%29/_edit)
+[**Andy Warhol: Saturday's Popeye (1961)**](https://github.com/Interactimation/popeye/wiki/Andy-Warhol:-Saturday's-Popeye-(1961))
 
 ![warhol thumb](https://raw.githubusercontent.com/Interactimation/popeye/master/SMALLOPAQUEpopeye_popart_warhol_squarePlex.gif)
 
