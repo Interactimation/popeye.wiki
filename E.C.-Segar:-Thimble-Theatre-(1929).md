@@ -1,4 +1,4 @@
-[popyey origins segar](https://raw.githubusercontent.com/Interactimation/popeye/master/SMALLOPAQUEpopeye_origins_segar_squarePlex.png)
+![popeye origins segar](https://raw.githubusercontent.com/Interactimation/popeye/master/SMALLOPAQUEpopeye_origins_segar_squarePlex.png)
 
 Popeye is born early in 1929, one of a cast of thousands in _Thimble Theater_ -a long-running strip, already in progress
 
