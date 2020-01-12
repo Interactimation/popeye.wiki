@@ -1,3 +1,6 @@
+### Roy Lichtenstein  
+#### Popeye (1961)
+
 ![lichtenstein popeye 1961](https://raw.githubusercontent.com/Interactimation/popeye/master/SMALLOPAQUEpopeye_popart_lichtenstein_squarePlex.png)
 
 Lichtenstein signs this painting with a copyright symbol (his first) -which visually echoes the lid of the can
