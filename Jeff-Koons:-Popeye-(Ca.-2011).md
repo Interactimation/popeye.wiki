@@ -5,14 +5,15 @@
 )
 Part of a whole series of works, including one piece which sold for $28 million, the various incarnations of Popeye by Jeff Koons are licensed copies of a licensed character -a fact not exactly advertised by the artist, who does not fabricate the sculptures
 
-[**POP ART**](https://github.com/Interactimation/popeye/wiki/Pop-Art/_edit)
+---- 
 
-[**Warhol**](https://github.com/Interactimation/popeye/wiki/Andy-Warhol%3A-Saturday%27s-Popeye-%281961%29/_edit)  
-[**Lichtenstein**](https://github.com/Interactimation/popeye/wiki/Roy-Lichtenstein:-Popeye-(1961))  
-[**Koons**](https://github.com/Interactimation/popeye/wiki/Jeff-Koons:-Popeye-(Ca.-2011))
+[**ORIGINS** Media](https://github.com/Interactimation/popeye/wiki/ORIGINS-(Media))  
+[**POP CULTURE**](https://github.com/Interactimation/popeye/wiki/POP-CULTURE)  
+[**POP ART**](https://github.com/Interactimation/popeye/wiki/POP-ART)  
 
-[**HOME**](https://github.com/Interactimation/popeye/wiki)
+[**HOME: PopeyePLEX**](https://github.com/Interactimation/popeye/wiki/HOME:-PopeyePLEX)
 
+----
 
 img  
 stainless  
