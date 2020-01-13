@@ -1,4 +1,4 @@
-# The Popeye Wiki
+# The Popeye Plex
 ## Exists as background, research and support to the _Popeye Project_ (Coming Soon)
 
 ### A Table of Topics
