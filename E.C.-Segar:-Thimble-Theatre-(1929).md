@@ -9,6 +9,16 @@ This is his medium for years, a daily comic strip -he is an instant hit and rema
 
 When Popeye enters the Public Domain (PD) in the US in 2025, it will be in this incarnation, but the character is all here: Spinach, Girlfriend, Bully, his Peculiar Diction...
 
+---- 
+
+[**ORIGINS** Media](https://github.com/Interactimation/popeye/wiki/ORIGINS-(Media))  
+[**POP CULTURE**](https://github.com/Interactimation/popeye/wiki/POP-CULTURE)  
+[**POP ART**](https://github.com/Interactimation/popeye/wiki/POP-ART)  
+
+[**HOME: PopeyePLEX**](https://github.com/Interactimation/popeye/wiki/HOME:-PopeyePLEX)
+
+----
+
 img  
 http://popeye.com/timeline/  
 more  
