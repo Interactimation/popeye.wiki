@@ -25,4 +25,7 @@ The Arcade Game: Derivative, sure, but stick Popeye all over it, rig the set vag
 
 The Game Boy game looks like more fun...
 
+[**HOME: PopeyePLEX**](https://github.com/Interactimation/popeye/wiki/HOME:-PopeyePLEX)
+
+
 
