@@ -9,14 +9,15 @@ Popeye is an intellectual property, one this artist did not create -is this a pl
 
 > ‘Don't pay any attention to what they write about you. Just measure it in inches.’ - Andy Warhol
 
-[**POP ART**](https://github.com/Interactimation/popeye/wiki/Pop-Art/_edit)
+---- 
 
-[**Warhol**](https://github.com/Interactimation/popeye/wiki/Andy-Warhol%3A-Saturday%27s-Popeye-%281961%29/_edit)  
-[**Lichtenstein**](https://github.com/Interactimation/popeye/wiki/Roy-Lichtenstein:-Popeye-(1961))  
-[**Koons**](https://github.com/Interactimation/popeye/wiki/Jeff-Koons:-Popeye-(Ca.-2011))
+[**ORIGINS** Media](https://github.com/Interactimation/popeye/wiki/ORIGINS-(Media))  
+[**POP CULTURE**](https://github.com/Interactimation/popeye/wiki/POP-CULTURE)  
+[**POP ART**](https://github.com/Interactimation/popeye/wiki/POP-ART)  
 
-[**HOME**](https://github.com/Interactimation/popeye/wiki)
+[**HOME: PopeyePLEX**](https://github.com/Interactimation/popeye/wiki/HOME:-PopeyePLEX)
 
+----
 
 img  
 https://www.artimage.org.uk/4144/roy-lichtenstein/popeye--1961  
