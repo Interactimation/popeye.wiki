@@ -25,4 +25,10 @@ In 2004, Popeye became the first brand ever to take over the lights of the Empir
 
 2009 on Segar's Birthday, Google Doodle goes PUNCH!
 
+---- 
+
+[**ORIGINS** Media](https://github.com/Interactimation/popeye/wiki/ORIGINS-(Media))  
+[**POP CULTURE**](https://github.com/Interactimation/popeye/wiki/POP-CULTURE)  
+[**POP ART**](https://github.com/Interactimation/popeye/wiki/POP-ART)  
+
 [**HOME: PopeyePLEX**](https://github.com/Interactimation/popeye/wiki/HOME:-PopeyePLEX)
