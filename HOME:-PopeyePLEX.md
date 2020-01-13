@@ -81,11 +81,6 @@ Lichtenstein signs this painting with a copyright symbol (his first) -which visu
 
 Popeye is an intellectual property, one this artist did not create -is this a playful flaunting of copyright? Or does it represent a sort of "prior claim" on Warhol?
 
-img  
-https://www.artimage.org.uk/4144/roy-lichtenstein/popeye--1961  
-more  
-https://www.theartstory.org/artist/lichtenstein-roy/artworks/
-
 ### Jeff Koons  
 #### Popeye (ca. 2011) 
 
