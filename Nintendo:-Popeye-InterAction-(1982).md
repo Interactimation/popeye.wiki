@@ -8,7 +8,7 @@ The Arcade Game: Derivative, sure, but stick Popeye all over it, rig the set vag
 The Game Boy game looks like more fun...
 
 vid  
-http://popeye.com/timeline/
+http://popeye.com/timeline/  
 img  
 game boy screen  
 https://www.youtube.com/watch?v=PUJ26FV7G0A  
