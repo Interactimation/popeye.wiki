@@ -23,4 +23,4 @@ Popeye is an intellectual property, one this artist did not create -is this a pl
 
 Part of a whole series of works, including one piece which sold for $28 million, the various incarnations of Popeye by Jeff Koons are licensed copies of a licensed character -a fact not exactly advertised by the artist, who does not fabricate the sculptures
 
-[**HOME**](https://github.com/Interactimation/popeye/wiki)
+[**HOME: PopeyePLEX**](https://github.com/Interactimation/popeye/wiki/HOME:-PopeyePLEX)
